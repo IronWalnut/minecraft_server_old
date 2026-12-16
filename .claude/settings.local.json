@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//etc/systemd/system/**)",
+      "Read(//etc/systemd/**)",
+      "Read(//usr/lib/systemd/**)",
+      "Bash(systemctl cat *)",
+      "Read(//home/kwalton/.config/systemd/user/**)",
+      "Bash(systemctl --user list-units --type=service,timer)",
+      "Bash(loginctl show-user *)",
+      "Bash(crontab -l)",
+      "Bash(systemctl --user list-timers watch_bedrock.timer)",
+      "Bash(systemctl --user status watch_bedrock.timer)",
+      "Read(//home/**)",
+      "Read(//root/**)",
+      "Bash(systemctl --user daemon-reload)",
+      "Bash(systemctl list-units *)",
+      "Bash(lscpu)"
+    ]
+  }
+}
