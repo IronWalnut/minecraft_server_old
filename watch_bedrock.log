@@ -179768,3 +179768,12 @@ Downloading server zip...
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 26 97.3M   26 26.0M    0     0  44.1M      0  0:00:02 --:--:--  0:00:02 44.1M 98 97.3M   98 95.5M    0     0  60.1M      0  0:00:01  0:00:01 --:--:-- 60.1M100 97.3M  100 97.3M    0     0  60.2M      0  0:00:01  0:00:01 --:--:-- 60.2M
 Extracting...
 Stopping minecraft service...
+To github.com:IronWalnut/minecraft_server.git
+   7c50867..a7050ea  main -> main
+Installing new files...
+Removing development_behavior_packs/
+Removing development_resource_packs/
+Removing development_skin_packs/
+Removing minecraftpe/
+Removing premium_cache/
+Removing world_templates/
