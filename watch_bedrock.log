@@ -179756,3 +179756,15 @@ Upgrade complete!
 2026-12-13T02:00:01-05:00 - No change (1.26.70.3)
 2026-12-14T02:00:02-05:00 - No change (1.26.70.3)
 2026-12-15T02:00:01-05:00 - No change (1.26.70.3)
+2026-12-15T19:51:19-05:00 - New Bedrock version found!
+Current: 1.26.70.3
+New: 1.26.71.1
+Triggering update...
+URL: https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip
+Version: 1.26.71.1
+Downloading server zip...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 26 97.3M   26 26.0M    0     0  44.1M      0  0:00:02 --:--:--  0:00:02 44.1M 98 97.3M   98 95.5M    0     0  60.1M      0  0:00:01  0:00:01 --:--:-- 60.1M100 97.3M  100 97.3M    0     0  60.2M      0  0:00:01  0:00:01 --:--:-- 60.2M
+Extracting...
+Stopping minecraft service...
