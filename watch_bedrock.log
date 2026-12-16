@@ -179777,3 +179777,8 @@ Removing development_skin_packs/
 Removing minecraftpe/
 Removing premium_cache/
 Removing world_templates/
+To github.com:IronWalnut/minecraft_server.git
+   a7050ea..410f23f  main -> main
+ * [new tag]         release/1.26.71.1 -> release/1.26.71.1
+Upgrade complete!
+Starting minecraft service...
